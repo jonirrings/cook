@@ -10,7 +10,6 @@ import {
 import { TanStackDevtools } from '@tanstack/solid-devtools'
 import { SolidQueryDevtoolsPanel } from '@tanstack/solid-query-devtools'
 import { TanStackRouterDevtoolsPanel } from '@tanstack/solid-router-devtools'
-import { TableDevtoolsPanel } from '@tanstack/solid-table-devtools'
 
 import '@fontsource/inter/400.css'
 
@@ -59,10 +58,6 @@ function ShellComponent() {
           <Outlet />
           <TanStackDevtools
             plugins={[
-              {
-                name: 'TanStack Table',
-                render: <TableDevtoolsPanel />,
-              },
               {
                 name: 'TanStack Query',
                 render: <SolidQueryDevtoolsPanel />,
